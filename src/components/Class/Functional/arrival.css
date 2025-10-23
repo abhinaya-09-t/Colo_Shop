@@ -1,0 +1,23 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+.products{
+ margin-top: 20px;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  
+}
+.product{
+  border: 2px solid whitesmoke;
+}
+.top{
+   text-align: center;
+
+}
+:no-button{
+  height: 50px;
+  width: 100px;
+  background-color: red;
+}

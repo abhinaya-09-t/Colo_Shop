@@ -1,0 +1,22 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+.ch1 img{
+    width: 100vw;
+    position: absolute;
+}
+.innerchildch1{
+    position: relative;
+    top: 150px;
+    left: 200px;
+}
+.maintxt{
+    font-size: 50px
+}
+button{
+    background-color: rgb(254, 76, 80);
+    border: white;
+    padding: 10px;
+    color: white;
+}

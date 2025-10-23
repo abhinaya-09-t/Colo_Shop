@@ -1,0 +1,26 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+a{
+    text-decoration: none ;
+    color: rgb(255, 255, 255);
+}
+.nav{
+    width: 100vw;
+    display: flex;
+    justify-content: space-around;
+    padding: 2%;
+    box-shadow: rgba(28, 7, 7, 0.15) 2px 2px 15px;
+}
+.ch2{
+    display: flex;
+    gap: 20px;
+}
+#shop{
+    color: rgb(254, 76, 80);
+}
+.ch1{
+    display: flex;
+    gap: 0px;
+}
